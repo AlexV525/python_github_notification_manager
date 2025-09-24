@@ -4,6 +4,8 @@ English | [中文](README_ZH.md)
 
 A Python toolkit for managing GitHub notifications, supporting fetching notifications, viewing details, and marking as read.
 
+This is especially helpful to deal with invisible spam notifications that the repo was set to private after they mentioned you.
+
 ## Features
 
 - 📬 Get GitHub notifications (unread/all)
